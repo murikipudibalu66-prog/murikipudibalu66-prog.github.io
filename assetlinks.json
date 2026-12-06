@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.murikipudibalu.woodchess",
+        "sha256_cert_fingerprints": ["4E:2D:16:5A:B2:24:DD:90:76:55:B6:7F:63:F0:13:4A:6D:27:43:F9:1F:76:7A:A5:73:0C:87:E0:32:0E:22:8E"]
+      }
+    }]
